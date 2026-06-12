@@ -20,8 +20,11 @@ A platform that connects IT students with businesses and supports the entire int
 * Internship progress tracking
 * Evaluation and result management
 * RESTful API Integration
+
 github: https://gitlab.com/sep490_g79/fe_internconnect
+
 github backup: https://github.com/nguyenducit21/SEP490_Backup
+
 document: https://drive.google.com/drive/folders/1RNT6OZyThwsDvRZMro1bIMV9ynk11bb-?usp=drive_link
 
 ---
