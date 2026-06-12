@@ -11,7 +11,7 @@ Hi 👋, I'm Duc<br><br>Fullstack Developer passionate about building modern web
 
 A platform that connects IT students with businesses and supports the entire internship lifecycle, from application and project execution to progress tracking and evaluation.
 
-**Tech Stack:** ReactJS
+**Tech Stack:** ReactJS, Bootstrap
 
 **Key Features:**
 
@@ -20,6 +20,9 @@ A platform that connects IT students with businesses and supports the entire int
 * Internship progress tracking
 * Evaluation and result management
 * RESTful API Integration
+github: https://gitlab.com/sep490_g79/fe_internconnect
+github backup: https://github.com/nguyenducit21/SEP490_Backup
+document: https://drive.google.com/drive/folders/1RNT6OZyThwsDvRZMro1bIMV9ynk11bb-?usp=drive_link
 
 ---
 
@@ -27,7 +30,7 @@ A platform that connects IT students with businesses and supports the entire int
 
 A restaurant management application designed to streamline restaurant operations.
 
-**Tech Stack:** ReactJS, NodeJS, ExpressJS, MongoDB
+**Tech Stack:** ReactJS,Bootstrap, NodeJS, ExpressJS, MongoDB
 
 **Key Features:**
 
@@ -36,13 +39,15 @@ A restaurant management application designed to streamline restaurant operations
 * Table Reservation
 * Customer Management
 
+github: https://github.com/nguyenducit21/WDP301
+
 ---
 
 ### 📌 Blog Website
 
 A simple blogging platform built during internship training.
 
-**Tech Stack:** ReactJS
+**Tech Stack:** ReactJS, Bootstrap
 
 **Key Features:**
 
@@ -50,6 +55,8 @@ A simple blogging platform built during internship training.
 * View Post Details
 * Create New Posts
 * Reusable Components
+
+github: https://github.com/ducnbhe171849/Mock-Project
 
 ---
 [![](https://komarev.com/ghpvc/?username=nguyenducit21&icon=0&color=0)](https://visitcount.itsvg.in)
